@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Naisha Malik — Economics Research &amp; Policy Portfolio</title>
-<meta name="description" content="Economics portfolio of Naisha Malik: essays on macroeconomics and financial economics, with behavioural economics writing and policy research to follow.">
+<meta name="description" content="Economics portfolio of Naisha Malik: essays on macroeconomics, financial economics, behavioural economics and public policy, with a focus on India.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -122,8 +122,11 @@ h1,h2,h3{color:#1D2926}
   <!-- Research pipeline -->
   <div class="mt-20 pt-10 double-rule">
     <h3 class="font-serif font-medium text-2xl">Current Research Pipeline</h3>
-    <div id="pipe-filters" class="mt-5 flex flex-wrap gap-2" role="group" aria-label="Filter pipeline by status"></div>
-    <ul id="pipe-list" class="mt-6 grid md:grid-cols-2 gap-5"></ul>
+    <article class="mt-6 bg-ivory border border-rule border-l-[4px] border-l-terra p-6 shadow-soft">
+      <p class="inline-block bg-terra text-ivory text-xs font-semibold px-3 py-1 rounded-full">Data Collection</p>
+      <h4 class="mt-4 font-serif font-medium text-2xl leading-snug text-forest">Last-Mile Pricing and Commuter Mode Choice in Gurugram’s Metro Network</h4>
+      <p class="mt-3 max-w-3xl leading-relaxed">Examining how auto-rickshaw fare friction, app surge pricing, and daily travel habits keep NCR commuters in private cars despite metro expansion, and whether flat-fare feeder passes can reduce road congestion.</p>
+    </article>
   </div>
 </section>
 
@@ -197,7 +200,7 @@ const Q = "?auto=format&fit=crop&w=1200&q=80";
 const articles = [
   {
     id: "article-1",
-    title: "Chokepoint Economics: What the Strait of Hormuz Crisis Teaches Us About Stagflation",
+    title: "Strait of Hormuz Disruptions and the Central Bank Stagflation Dilemma",
     category: "Macroeconomics",
     author: "Naisha Malik",
     date: "2026",
@@ -214,10 +217,10 @@ const articles = [
     notes: `<p class="font-semibold text-forest">Data sources</p><ul class="list-disc ml-5 space-y-1"><li>Oil and LNG flows: US EIA (2025) and IEA (n.d.).</li><li>Global inflation of 3.9% for 2026: UN DESA mid-2026 update, raised from 3.1% in January.</li><li>India's import reliance: about 85% (PRS Legislative Research, 2026); PPAC data reported in the press put it near 88% for 2024-25.</li><li>Policy guidance: IMF blogs (April and May 2026) and the RBI Monetary Policy Report (April 2026).</li></ul><p class="font-semibold text-forest">Analytical notes</p><ul class="list-disc ml-5 space-y-1"><li>The AD-AS diagram is stylised: it shows direction, not magnitude.</li><li>The oil slider is an illustration built on the assumptions listed under it. It holds the rupee constant and ignores subsidies, stockpiles and demand responses, so it is not a forecast.</li><li>How far oil prices feed into inflation differs by country and over time.</li></ul>`,
     content: `
 <p>In high school economics, inflation is usually taught as a demand story: people have too much money, buy too much stuff, and prices go up. Watching shipping disruptions unfold in the Strait of Hormuz shows how quickly real-world geography can flip that story upside down.</p>
-<h2>1. How One Narrow Waterway Moves Global Prices</h2>
+<h2>How One Waterway Moves Global Prices</h2>
 <p>Sitting between Oman and Iran, the Strait of Hormuz is only 21 miles wide at its narrowest point, yet about 20 million barrels of oil a day, roughly a fifth of global petroleum consumption, passes through it, along with about a fifth of global liquefied natural gas (LNG) trade (U.S. Energy Information Administration, 2025). A waterway does not even need to be completely closed to rattle global markets. In 2026 the disruption went further: the IMF described the strait as closed and critical energy facilities as damaged (International Monetary Fund, 2026a). When maritime tensions rise, war-risk insurance for tankers spikes overnight, ships take longer detours, and countries start dipping into emergency oil reserves. Because short-run demand for oil is <span class="term" tabindex="0" data-def="Demand barely changes when the price changes, because people and firms cannot easily switch away.">price-inelastic</span> (airlines, delivery trucks, and power plants cannot switch away from fuel overnight), even a small drop in shipping reliability causes a sharp jump in crude prices, which helped push the United Nations' 2026 global inflation forecast up to 3.9 per cent, from 3.1 per cent in January (United Nations DESA, 2026).</p>
 <div data-chart="adas"></div>
-<h2>2. The Central Bank's Stagflation Dilemma</h2>
+<h2>Why Interest Rate Hikes Struggle Against Supply Shocks</h2>
 <p>When inflation climbs during an economic boom, central banks follow a simple rule: raise interest rates to make borrowing more expensive, slow down consumer spending, and cool prices back down.</p>
 <p>An energy chokepoint breaks that playbook because it creates an <span class="term" tabindex="0" data-def="A sudden rise in production costs that reduces how much an economy can supply at every price level.">adverse supply shock</span>, not a spending boom (Blanchard &amp; Galí, 2007). Expensive oil and gas raise production costs for factories, airlines, and farmers while leaving families with less money to spend on everything else. On an AD-AS graph, the short-run aggregate supply curve shifts inward, which means prices go up at the same time economic growth slows down.</p>
 <p>That leaves central banks like the Federal Reserve and the Reserve Bank of India (RBI) stuck in a classic <span class="term" tabindex="0" data-def="Stagnant growth and high inflation at the same time, so fighting one problem tends to worsen the other.">stagflation trap</span>:</p>
@@ -226,7 +229,7 @@ const articles = [
 <li>If they cut interest rates to protect jobs, they risk letting temporary fuel spikes turn into broader wage and price increases across the whole economy.</li>
 </ul>
 <p>As Blanchard and Galí (2007) pointed out in their research on oil shocks, central banks cannot print barrels of oil. They can only decide how the pain gets split between higher inflation and slower growth.</p>
-<h2>3. Why India Feels the Ripple Effects Faster</h2>
+<h2>How the Shock Hits India’s Economy</h2>
 <p>For a major energy importer like India, which imports roughly 85 per cent or more of its crude oil (PRS Legislative Research, 2026) and takes much of its LNG through Hormuz (International Energy Agency, n.d.), the crisis reaches households through three channels:</p>
 <ol>
 <li><strong>A Wider Trade Deficit:</strong> Because India still needs roughly the same amount of fuel even when prices jump, its total oil import bill climbs fast, widening the current account deficit (Reserve Bank of India, 2026).</li>
@@ -234,14 +237,14 @@ const articles = [
 <li><strong>Fiscal Opportunity Cost:</strong> When petrol and cooking-gas prices rise, the government faces heavy pressure to cut fuel taxes or expand subsidies. Every rupee spent subsidising fuel is a rupee taken away from long-term investments like schools, highways, and clean power grids.</li>
 </ol>
 <div data-chart="oil"></div>
-<h2>4. Three Smarter Policy Fixes</h2>
+<h2>Practical Policy Responses</h2>
 <p>Since hiking interest rates cannot fix a shipping bottleneck, policymakers have to combine steady central banking with careful budget choices:</p>
 <ol>
 <li><strong>Focus on core inflation, not just pump prices.</strong> Central banks should stay calm during the initial jump in petrol prices and only raise rates if "core inflation" (prices excluding volatile food and fuel) starts creeping up across the wider economy (Reserve Bank of India, 2026).</li>
 <li><strong>Use targeted cash transfers instead of blanket tax cuts.</strong> Cutting fuel taxes for everyone is expensive and mostly helps wealthier households who drive more. Sending direct cash support to lower-income families protects the people who need help most at a much lower budget cost (Gourinchas et al., 2026).</li>
 <li><strong>Treat renewable energy as inflation protection.</strong> Building more domestic solar and wind power helps the climate, but for an oil-importing country it also permanently reduces how vulnerable the economy is to maritime chokepoints (International Monetary Fund, 2026a).</li>
 </ol>
-<h2>5. Conclusion</h2>
+<h2>Conclusion</h2>
 <p>The Strait of Hormuz crisis shows that macroeconomics is closely tied to trade routes and supply chains, not just equations on a whiteboard. When a geopolitical chokepoint squeezes global oil supply, aggressive interest rate hikes risk hurting growth without fixing the root problem. A better response pairs patient monetary policy with targeted help for vulnerable families and long-term investment in clean, domestic energy.</p>
 <h2>References</h2>
 <ul class="refs">
@@ -257,7 +260,7 @@ const articles = [
   },
   {
     id: "article-2",
-    title: "The Founder Discount: Key-Man Risk, Vendor Financing, and Governance in the Post-Huang Nvidia Crisis",
+    title: "Key-Man Risk, Vendor Financing, and Corporate Governance at Nvidia",
     category: "Financial Economics",
     author: "Naisha Malik",
     date: "2026",
@@ -274,17 +277,17 @@ const articles = [
     notes: `<p class="font-semibold text-forest">Data sources</p><ul class="list-disc ml-5 space-y-1"><li>Share fall: Globes (early trading, 12 November 2026); market value lost: Al Jazeera.</li><li>Revenue: RTTNews, summarising NVIDIA's 17 November 2026 results release.</li><li>SEC probe: reported by the Wall Street Journal, seen here through TweakTown (a secondary source).</li></ul><p class="font-semibold text-forest">Analytical notes</p><ul class="list-disc ml-5 space-y-1"><li>Reports about Huang's relationships and Megaspeed are allegations and investigations, not findings. Megaspeed has been reported as denying wrongdoing.</li><li>Linking the share fall to key-man risk and opaque financing is my interpretation; other factors may have contributed.</li><li>The story is still developing; this essay reflects reporting to 20 November 2026.</li></ul>`,
     content: `
 <p>In standard finance classes, a company's stock price is supposed to move with its earnings: if sales smash expectations, the stock goes up. Nvidia's leadership crisis shows how a share price can fall hard even when the earnings are excellent.</p>
-<h2>1. Record Revenue, Plunging Stock</h2>
+<h2>Record Revenue Alongside a Falling Stock Price</h2>
 <p>On 12 November 2026, Jensen Huang stepped down as Nvidia's CEO and left its board, days after the board opened an independent investigation into reports about his relationship with an executive linked to Megaspeed, a Singapore-based Nvidia customer that is itself under investigation over alleged chip diversion to China (Reuters, 2026; Al Jazeera, 2026). Shares fell by more than 12 per cent in early trading (Globes, 2026), and Nvidia reportedly lost over $600 billion in market value (Al Jazeera, 2026). Five days later the company reported record quarterly revenue of $115.8 billion, up 103 per cent on a year earlier (RTTNews, 2026). The order of events is the point: the sell-off came before the earnings, and the earnings did not cancel it. The Wall Street Journal then reported that the SEC had opened a civil investigation into whether Nvidia's disclosures misled investors (TweakTown, 2026). To understand why investors panicked while money was pouring in, you have to look past the income statement and ask how much of Nvidia's value rested on trust and leadership stability.</p>
 <div data-chart="shock"></div>
-<h2>2. The High Cost of "Key-Man" Risk</h2>
+<h2>The Cost of Key-Man Risk</h2>
 <p>In corporate finance, <span class="term" tabindex="0" data-def="The danger that a company's strategy, partnerships and investor confidence depend so heavily on one person that losing them threatens the business.">key-man risk</span> happens when a company's strategy, partnerships, and investor confidence depend so heavily on a single leader that losing them threatens the entire business (Bennedsen et al., 2020).</p>
 <p>Huang co-founded Nvidia in 1993 and led it for 33 years. He was not just its CEO but the public face of the AI boom, and stocks moved at the mere mention of his name. When a founder-CEO becomes practically irreplaceable, investors quietly bake a "founder premium" into the stock price. The moment Huang stepped down unexpectedly, that premium came under threat. Even if Nvidia's chips remained the best on the market, investors had reason to demand a higher equity risk premium to hold the stock during an uncertain leadership transition, with CFO Colette Kress named interim CEO (Reuters, 2026).</p>
-<h2>3. How Vendor Financing Blurred Real Demand</h2>
+<h2>How Vendor Financing Blurs Real Demand</h2>
 <p>A second reason markets reacted so sharply is <span class="term" tabindex="0" data-def="A situation where one side of a deal, here company insiders, knows much more than the other side, here outside investors.">information asymmetry</span>, which is when company insiders know far more about the true health of sales than outside investors do (Akerlof, 1970).</p>
 <p>In September 2025 Nvidia said it would invest as much as $100 billion in OpenAI to help fund data centres built around Nvidia chips, and analysts immediately questioned whether this kind of <span class="term" tabindex="0" data-def="When a supplier funds its own customers, who then spend that money buying the supplier's products, so demand may be partly self-created.">circular vendor financing</span> could give investors an inflated picture of true AI demand (Business Standard, 2025). The concern is that revenue funded by the seller's own capital is harder to read than revenue from customers paying with their own profits. Reports that Nvidia had stopped separately disclosing its sales to Singapore, where Megaspeed is based, added to the opacity (TweakTown, 2026).</p>
 <p>When the SEC story broke, investors had to ask whether all of that $115.8 billion in revenue was as clean and repeatable as it looked on paper. In financial markets, uncertainty about accounting transparency almost always triggers a valuation discount.</p>
-<h2>4. The Principal-Agent Lesson for Tech Giants</h2>
+<h2>Governance Lessons for Large Tech Firms</h2>
 <p>Economists Michael Jensen and William Meckling (1976) described the <span class="term" tabindex="0" data-def="The conflict that arises when managers (agents) do not always act in the best long-term interest of shareholders (principals).">principal-agent problem</span>: managers (agents) do not always act in the best long-term interest of shareholders (principals) unless strong oversight keeps them in check.</p>
 <p>When a tech stock is skyrocketing, shareholders rarely complain about board oversight or complex financing deals. Governance cracks only show up when a shock hits. The episode points to three governance standards:</p>
 <ol>
@@ -292,7 +295,7 @@ const articles = [
 <li>Clearer geographic revenue reporting so investors know exactly where chips are sold versus where they are actually deployed.</li>
 <li>Transparent succession planning so a single executive departure cannot erase hundreds of billions in market value in a single day.</li>
 </ol>
-<h2>5. Conclusion</h2>
+<h2>Conclusion</h2>
 <p>Nvidia's post-Huang sell-off is a reminder that in financial economics, how a company earns its revenue matters as much as how much it earns. Dominant technology can drive extraordinary profits for years, but lasting market value still depends on transparent accounting, independent board oversight, and strong corporate governance. Many of the facts here are still developing, so this essay reflects reporting up to 20 November 2026.</p>
 <h2>References</h2>
 <ul class="refs">
@@ -307,14 +310,116 @@ const articles = [
 <li>TweakTown. (2026, November). SEC opens investigation into NVIDIA over whether investors were misled to boost earnings (citing the Wall Street Journal).</li>
 </ul>`
   },
-  { id: "soon-behavioural", status: "soon", title: "Coming soon", category: "Behavioural Economics", image: U + "photo-1507842217343-583bb7270b66" + Q, excerpt: "A new piece in Behavioural Economics will appear here." }
+  {
+    id: "article-3",
+    title: "QR Codes, Buy-Now-Pay-Later, and Everyday Spending Habits in India",
+    category: "Behavioural Economics",
+    author: "Naisha Malik",
+    date: "2026",
+    readingTime: "5 min read",
+    image: U + "photo-1456513080510-7bf3a84b82f1" + Q,
+    excerpt: "In introductory economics, a rupee has the same value whether you hand over cash or scan a QR code. Real spending behaviour looks very different. With UPI handling over 23 billion transactions in a single month, and instant Buy-Now-Pay-Later (BNPL) options on top, paying has become nearly effortless. Drawing on Prelec and Loewenstein's (1998) work on the pain of paying, Thaler's (1985) mental accounting and present bias, this essay examines why frictionless payments can encourage overspending and how simple app design changes could restore financial awareness.",
+    takeaway: "When paying feels painless, small purchases stop feeling like real spending.",
+    tags: ["Behavioural Economics", "UPI", "BNPL", "India"],
+    takeaways: [
+      { label: "The Habit", text: "UPI now handles about 85% of India's payments by volume, and paying takes seconds and leaves no physical trace." },
+      { label: "The Biases", text: "The pain of paying fades, mental accounting hides small purchases, and present bias makes instalments feel cheap." },
+      { label: "Design Fixes", text: "A running weekly total at the PIN screen, a cooling-off step for new BNPL lines, and opt-in savings round-ups." }
+    ],
+    notes: `<p class="font-semibold text-forest">Data sources</p><ul class="list-disc ml-5 space-y-1"><li>UPI share of payments: about 85% by volume in the second half of 2025 (RBI Payment System Report, December 2025). The first half of 2026 was reported at 86.7%.</li><li>Record monthly UPI volume of 2,366 crore (23.66 billion) in July 2026: Ministry of Finance backgrounder on PIB.</li></ul><p class="font-semibold text-forest">Analytical notes</p><ul class="list-disc ml-5 space-y-1"><li>The simulator is an illustration. The 20% and 15% effects are my assumptions to show the mechanism, not estimates from a study.</li><li>Soman (2001) and Prelec and Loewenstein (1998) come from experiments and surveys in other settings, so how far they carry over to UPI in India is an open question.</li><li>The three design fixes are my suggestions, not existing regulation.</li></ul>`,
+    content: `
+<p>Textbook microeconomics assumes people weigh every purchase carefully: before buying a ₹300 cold coffee or ordering late-night food, you compare that ₹300 against everything else you could do with it.</p>
+<h2>Why Digital Payments Feel Different From Cash</h2>
+<p>Anyone who uses UPI daily knows our brains rarely calculate that way. Pulling a crisp ₹500 note out of your wallet and handing it to a shopkeeper creates a clear sense of loss, because you physically see your money leave. Scanning a QR code and entering a PIN takes three seconds and leaves no physical trace. UPI now accounts for about 85 per cent of all payment transactions in India by volume (Reserve Bank of India, 2026), and in July 2026 alone it handled a record 23.66 billion transactions (Press Information Bureau, 2026). Understanding how invisible payments affect everyday budgets has become a central question in behavioural economics.</p>
+<div data-chart="sim"></div>
+<h2>Three Psychological Drivers of One-Tap Spending</h2>
+<p>Behavioural economists point to three mental shortcuts that help explain why digital wallets and instant credit weaken self-control:</p>
+<ul>
+<li><strong>Numbing the pain of paying.</strong> Prelec and Loewenstein (1998) developed the idea of the <span class="term" tabindex="0" data-def="The mild discomfort of handing over money, which works as a natural brake on impulse buying.">pain of paying</span>. Cash hurts to hand over because the loss is immediate and visible, and experimental evidence suggests the way you pay changes how much you spend (Soman, 2001). A fast digital wallet removes that speed bump, so frequent ₹150 to ₹400 payments can feel almost costless until the bank statement arrives weeks later.</li>
+<li><strong>Mental accounting and small-change blindness.</strong> Thaler (1985) showed that people sort money into separate buckets instead of treating it as one budget. This is called <span class="term" tabindex="0" data-def="Treating money differently depending on its mental label, such as 'snacks' or 'travel', instead of as one overall budget.">mental accounting</span>. When you make ten small UPI payments a day for auto rides, snacks and subscriptions, each one feels like harmless pocket change rather than a real expense.</li>
+<li><strong>Present bias and Buy-Now-Pay-Later.</strong> When shopping apps pair one-tap UPI with instant instalments, they tap into <span class="term" tabindex="0" data-def="The tendency to value a reward today far more than a larger or equal one later, so future costs feel smaller than they are.">hyperbolic discounting</span>, our habit of valuing a reward today far more than a bill due next month (Laibson, 1997). Splitting a ₹3,000 purchase into three ₹1,000 payments makes the item feel cheaper in the moment while quietly building future debt.</li>
+</ul>
+<h2>Simple Design Changes for Payment Apps</h2>
+<p>Digital payments have brought huge convenience across India, from street vendors to university campuses. The answer is not going back to cash but using smarter choice architecture (Thaler &amp; Sunstein, 2008), so that payment screens help users stay mindful. These three ideas are my own suggestions rather than existing rules:</p>
+<ul>
+<li><strong>Display a running weekly total on the PIN screen.</strong> Instead of hiding totals inside monthly statements, apps could show one line above the PIN pad with how much the user has spent that week. Making cumulative totals visible works against mental accounting blindness right before a purchase goes through.</li>
+<li><strong>Add a cooling-off step for BNPL credit.</strong> Regulators and fintech platforms could require a 24-hour wait or an extra confirmation before a new BNPL instalment line is activated, giving impulse buyers time to reconsider.</li>
+<li><strong>Offer opt-in micro-savings round-ups.</strong> Nudges work best when they run automatically. Round-up rules, where paying ₹185 through UPI automatically moves ₹15 into a savings account, use the same frictionless technology to build savings instead of draining them.</li>
+</ul>
+<h2>Conclusion</h2>
+<p>India's UPI expansion shows how quickly an economy changes when transaction friction disappears. Yet as the research of Prelec, Loewenstein and Thaler suggests, human psychology still relies on visible cues to judge cost. Pairing digital convenience with simple visual guardrails, like live spending counters and automatic savings round-ups, can keep payments effortless without making household budgets invisible.</p>
+<h2>References</h2>
+<ul class="refs">
+<li>Laibson, D. (1997). Golden Eggs and Hyperbolic Discounting. Quarterly Journal of Economics, 112(2), 443-478.</li>
+<li>Press Information Bureau, Ministry of Finance. (2026). Ten years of UPI: key statistics (backgrounder). https://pib.gov.in/PressReleseDetailm.aspx?PRID=2302657</li>
+<li>Prelec, D., &amp; Loewenstein, G. (1998). The Red and the Black: Mental Accounting of Savings and Debt. Marketing Science, 17(1), 4-28.</li>
+<li>Reserve Bank of India. (2026, 18 May). Payment System Report, December 2025. https://www.rbi.org.in/ScriptS/PublicationsView.aspx?id=23813</li>
+<li>Soman, D. (2001). Effects of Payment Mechanism on Spending Behavior: The Role of Rehearsal and Immediacy of Payments. Journal of Consumer Research, 27(4), 460-474.</li>
+<li>Thaler, R. H. (1985). Mental Accounting and Consumer Choice. Marketing Science, 4(3), 199-214.</li>
+<li>Thaler, R. H., &amp; Sunstein, C. R. (2008). Nudge: Improving Decisions About Health, Wealth, and Happiness. New Haven: Yale University Press.</li>
+</ul>`
+  },
+  {
+    id: "article-4",
+    title: "How Agentic AI Is Changing Entry-Level Jobs in India’s IT Sector",
+    category: "Public Policy",
+    author: "Naisha Malik",
+    date: "2026",
+    readingTime: "5 min read",
+    image: U + "photo-1507842217343-583bb7270b66" + Q,
+    excerpt: "For decades, India's technology industry, now estimated at $315 billion, grew by hiring large cohorts of recent graduates into routine coding, testing and support roles. Agentic AI, meaning software that can plan and finish multi-step workflows on its own, is starting to change that hiring pyramid. Using Acemoglu and Restrepo's (2019) task-based framework alongside NASSCOM (2026) and a Harvard Kennedy School working paper (Rashidi, 2026), this essay examines why entry-level tech jobs are shifting and how targeted training policies could help young workers move into higher-paying AI supervision roles.",
+    takeaway: "Starter tasks are being automated first, so policy should rebuild the first rung.",
+    tags: ["Public Policy", "AI", "Labour Markets", "India"],
+    takeaways: [
+      { label: "The Shift", text: "Agentic AI can complete whole workflows, and revenue in India's tech sector is growing faster than headcount (6.1% against 2.3% in FY26, NASSCOM estimates)." },
+      { label: "The Mechanism", text: "In the task-based framework, a displacement effect removes routine tasks while a reinstatement effect creates new ones, and timing decides who is hurt." },
+      { label: "Policy Priorities", text: "Retraining tax credits, co-funded AI-auditor apprenticeships, and social security that moves with the worker." }
+    ],
+    notes: `<p class="font-semibold text-forest">Data sources</p><ul class="list-disc ml-5 space-y-1"><li>$315 billion revenue, roughly 6 million employees, 6.1% revenue growth and 2.3% headcount growth are NASSCOM estimates for FY26 (Annual Strategic Review 2026, released 24 February 2026). The $315 billion covers the whole tech industry, including hardware and engineering R&amp;D, not only IT services.</li><li>The 12% and 28% wage premiums are from a World Bank report as cited in a PIB backgrounder (February 2026). They measure advertised pay in job postings.</li><li>The 6 to 13% and 15 to 20% falls come from a Harvard Kennedy School working paper by Sol Rashidi (June 2026) and describe US data.</li></ul><p class="font-semibold text-forest">Analytical notes</p><ul class="list-disc ml-5 space-y-1"><li>The early-career figures are early signals. Other factors, such as interest rates and post-pandemic over-hiring, may also be at work.</li><li>The retraining tax-credit idea draws on a US study (Acemoglu, Manera and Restrepo, 2020), so the same imbalance may not exist in India.</li></ul>`,
+    content: `
+<p>Until recently, most workplace AI tools acted like passive assistants: they drafted emails, summarised documents or suggested lines of code while a person stayed in control.</p>
+<h2>How Autonomous Agents Differ From Basic Chatbots</h2>
+<p>Companies are now deploying agentic AI, meaning autonomous software that can take a goal, pull data across several programs, test code and resolve customer tickets from start to finish with little step-by-step prompting.</p>
+<p>In economics class, new technology is often modelled as raising every worker's productivity equally. In practice, autonomous agents can take over entire blocks of routine entry-level work. McKinsey's 2026 survey found that 40 per cent of respondents at large organisations (revenues above $1 billion) are scaling AI agents, up from 27 per cent a year earlier, and 39 per cent of all respondents expect AI to reduce their organisation's total employment in the coming year (McKinsey &amp; Company, 2026).</p>
+<h2>Lessons From the Task-Based Model</h2>
+<p>To analyse how automation changes labour demand, Daron Acemoglu and Pascual Restrepo (2019) developed the <span class="term" tabindex="0" data-def="A way of studying technology by splitting jobs into separate tasks and asking which ones are done by people and which by machines.">task-based framework</span>. Rather than treating technology as one aggregate force, it breaks jobs into individual tasks shared between workers and machines, and it shows two opposing forces:</p>
+<ul>
+<li><strong>The displacement effect.</strong> When AI agents become cheaper and faster at routine tasks, such as debugging basic code, checking invoices or answering standard support queries, firms move those tasks from people to software. This is the <span class="term" tabindex="0" data-def="When machines take over tasks that workers used to do, reducing the share of work, and income, going to labour.">displacement effect</span>, and it reduces labour's share of income (Acemoglu &amp; Restrepo, 2019).</li>
+<li><strong>The reinstatement effect.</strong> At the same time, new technology creates new tasks where human judgement stays essential, such as auditing AI outputs for errors, setting safety rules and handling complex client decisions. Acemoglu and Restrepo call this the <span class="term" tabindex="0" data-def="When new technology creates fresh tasks for humans, which brings labour back into production and raises demand for workers.">reinstatement effect</span>.</li>
+</ul>
+<p>The friction lies in timing. A 2026 Harvard Kennedy School working paper by Sol Rashidi reports that, in US data, employment among workers aged 22 to 25 in AI-exposed jobs has fallen by 6 to 13 per cent, and graduate-level job postings by 15 to 20 per cent (Rashidi, 2026). These are early signals rather than proof, since other factors such as interest rates and post-pandemic over-hiring may also play a part. Still, when software absorbs the starter tasks that graduates learn on, the bottom rung of the career ladder narrows.</p>
+<h2>Why This Shift Matters for India</h2>
+<p>Few economies feel this change more directly than India. NASSCOM estimates that India's tech industry (IT services, business process management, engineering R&amp;D, software products and hardware) will earn about $315 billion in FY26 and employ roughly 6 million people (NASSCOM, 2026). For twenty years, the sector relied on a wide pyramid: large cohorts of junior engineers billed by the hour, managed by a smaller layer of senior leads.</p>
+<p>The numbers already hint at a change. NASSCOM projects revenue growth of 6.1 per cent in FY26 but headcount growth of only 2.3 per cent, with about 135,000 net jobs added (NASSCOM, 2026). The sector is still a net hirer, but revenue is no longer rising in step with headcount. NASSCOM also describes AI moving from experiments to outcome-led deployments, which suggests clients may increasingly pay for results rather than headcount. India also needs roughly 8 million new non-farm jobs a year until 2030 for its young workforce, according to the Economic Survey 2023-24, so rapid automation without upskilling risks squeezing entry-level hiring (Ministry of Finance, 2024).</p>
+<p>Wage data points to gains for workers who learn to work alongside AI. The government, citing a World Bank report, notes that jobs requiring digital skills carry an average 12 per cent wage premium, while AI-focused roles command 28 per cent (Press Information Bureau, 2026). These are premiums in advertised pay, not guaranteed earnings.</p>
+<div data-chart="stats"></div>
+<h2>Policy Priorities for Workforce Transition</h2>
+<p>Restricting AI adoption would only make Indian firms less competitive in global markets. Instead, policymakers and universities could focus on helping young workers move into higher-value supervision roles:</p>
+<ol>
+<li><strong>Provide tax credits for worker retraining.</strong> In the United States, tax rules tend to favour spending on software and equipment over spending on people (Acemoglu, Manera, &amp; Restrepo, 2020). A similar imbalance may exist in India, so targeted credits for certified AI-training programmes could encourage firms to upskill junior staff instead of freezing entry-level hiring.</li>
+<li><strong>Co-fund AI-auditor apprenticeships for graduates.</strong> Building on initiatives like NASSCOM's FutureSkills PRIME, public-private matching grants could co-fund 12-month apprenticeships where recent graduates learn to test, supervise and audit AI workflows in banking, healthcare and logistics.</li>
+<li><strong>Make social security portable across jobs.</strong> As technology careers become more project-based, linking health and retirement benefits to individual workers rather than a single employer would protect young people as they switch roles or retrain.</li>
+</ol>
+<h2>Conclusion</h2>
+<p>Agentic AI is pushing India's tech sector from a high-volume hiring engine towards a leaner, higher-skill industry. As Acemoglu and Restrepo (2019) argue, shared prosperity is never an automatic result of better software; it depends on training pipelines and labour institutions that keep pace. By investing early in AI supervision skills and protecting entry-level apprenticeships, India can turn autonomous AI into a pathway to higher wages instead of a barrier for young graduates.</p>
+<h2>References</h2>
+<ul class="refs">
+<li>Acemoglu, D., Manera, A., &amp; Restrepo, P. (2020). Does the US Tax Code Favor Automation? Brookings Papers on Economic Activity, Spring 2020, 231-285.</li>
+<li>Acemoglu, D., &amp; Restrepo, P. (2019). Automation and New Tasks: How Technology Displaces and Reinstates Labor. Journal of Economic Perspectives, 33(2), 3-30.</li>
+<li>McKinsey &amp; Company. (2026, August). The State of AI in 2026: On the Road to ROI. https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai</li>
+<li>Ministry of Finance, Government of India. (2024). Economic Survey 2023-24. New Delhi: Department of Economic Affairs.</li>
+<li>NASSCOM. (2026, 24 February). Annual Strategic Review 2026. National Association of Software and Service Companies.</li>
+<li>Press Information Bureau, Government of India. (2026, 12 February). AI@Work: Driving Productivity, Jobs, and Innovation (backgrounder). https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2226912</li>
+<li>Rashidi, S. (2026, June). The Future of Work in the Age of Automation, Augmentation, and Agentic AI (M-RCBG Associate Working Paper No. 276). Harvard Kennedy School. https://www.hks.harvard.edu/centers/mrcbg/publications/future-work-age-automation-augmentation-and-agentic-ai</li>
+</ul>`
+  }
 ];
 // ▲▲▲  END OF ARTICLES LIST  ▲▲▲
 
 
 /* ===== Everything below powers the website. You do not need to edit it. ===== */
-const categories = ["All","Macroeconomics","Financial Economics","Behavioural Economics"];
-const categoryColors = { "Macroeconomics":"#C46B48", "Financial Economics":"#C9922B", "Behavioural Economics":"#A8556A" };
+const categories = ["All","Macroeconomics","Financial Economics","Behavioural Economics","Public Policy"];
+const categoryColors = { "Macroeconomics":"#C46B48", "Financial Economics":"#C9922B", "Behavioural Economics":"#A8556A", "Public Policy":"#556B5E" };
 const interests = [
   ["Behavioural Economics","How psychology shapes the decisions people actually make."],
   ["Development Economics","What helps people and economies move out of poverty."],
@@ -325,12 +430,6 @@ const interests = [
   ["Quantitative Methods","The mathematical and statistical tools behind good analysis."],
   ["Economics of Education","How schooling affects opportunity and later life outcomes."]
 ];
-// Research pipeline: status must be "Researching" or "Drafting".
-const pipeline = [
-  { title: "Nvidia Corporate Governance & Key-Man Risk", status: "Drafting" },
-  { title: "Agentic AI & India's IT Labour Market", status: "Researching" }
-];
-const steps = ["Researching", "Drafting", "Published"];
 
 const chartHTML = `
 <figure class="my-10 bg-ivory border border-rule border-t-[5px] border-t-terra p-5 shadow-soft" style="font-size:16px;line-height:1.5">
@@ -414,6 +513,45 @@ function wireOil() {
   update();
 }
 
+const simHTML = `
+<figure class="my-10 bg-ivory border border-rule border-t-[5px] border-t-[#A8556A] p-5 shadow-soft" style="font-size:16px;line-height:1.5">
+  <p class="font-serif text-xl text-forest text-center">Frictionless Spending Simulator</p>
+  <p class="text-xs text-center opacity-70 mt-1">Illustrative model, not measured data</p>
+  <div class="grid sm:grid-cols-2 gap-5 mt-5">
+    <div><label for="sim-n" class="flex justify-between text-sm font-semibold text-forest"><span>Small impulse purchases</span><span id="sim-n-val"></span></label><input id="sim-n" type="range" min="2" max="20" step="1" value="8" class="w-full mt-2" style="accent-color:#C46B48"></div>
+    <div><label for="sim-a" class="flex justify-between text-sm font-semibold text-forest"><span>Average spend each</span><span id="sim-a-val"></span></label><input id="sim-a" type="range" min="100" max="500" step="50" value="250" class="w-full mt-2" style="accent-color:#C46B48"></div>
+  </div>
+  <div class="mt-6 space-y-4" aria-live="polite">
+    <div><div class="flex justify-between text-sm"><span class="font-semibold text-forest">Cash</span><span id="sim-cash"></span></div><div class="h-3 bg-rule mt-1"><div id="sim-cash-bar" class="h-3 bg-sage" style="transition:width .3s"></div></div></div>
+    <div><div class="flex justify-between text-sm"><span class="font-semibold text-forest">One-tap UPI</span><span id="sim-upi"></span></div><div class="h-3 bg-rule mt-1"><div id="sim-upi-bar" class="h-3" style="background:#C9922B;transition:width .3s"></div></div></div>
+    <div><div class="flex justify-between text-sm"><span class="font-semibold text-forest">UPI + BNPL</span><span id="sim-bnpl"></span></div><div class="h-3 bg-rule mt-1"><div id="sim-bnpl-bar" class="h-3 bg-terra" style="transition:width .3s"></div></div></div>
+  </div>
+  <p id="sim-note" class="text-sm text-center mt-5 font-semibold text-forest"></p>
+  <p class="text-xs mt-3 opacity-70">Assumptions (mine, for illustration): purchases are per week and a month is 4.3 weeks; one-tap UPI raises impulse purchases by 20% compared with cash; adding BNPL lifts the average spend per purchase by a further 15%.</p>
+</figure>`;
+function wireSim() {
+  const n = $("sim-n"), a = $("sim-a"), fmt = v => "₹" + Math.round(v).toLocaleString("en-IN");
+  const update = () => {
+    const N = +n.value, A = +a.value, W = 4.3;
+    const cash = N * A * W, upi = N * 1.2 * A * W, bnpl = N * 1.2 * A * 1.15 * W;
+    $("sim-n-val").textContent = N + " a week"; $("sim-a-val").textContent = "₹" + A;
+    [["cash", cash], ["upi", upi], ["bnpl", bnpl]].forEach(function (r) {
+      $("sim-" + r[0]).textContent = fmt(r[1]) + " a month";
+      $("sim-" + r[0] + "-bar").style.width = (r[1] / bnpl * 100) + "%";
+    });
+    $("sim-note").textContent = "In this model, one-tap UPI plus BNPL adds about " + fmt(bnpl - cash) + " a month (" + Math.round((bnpl / cash - 1) * 100) + "%) compared with paying cash.";
+  };
+  n.addEventListener("input", update); a.addEventListener("input", update); update();
+}
+const statsHTML = `
+<figure class="my-10 bg-ivory border border-rule border-t-[5px] border-t-sage p-5 shadow-soft" style="font-size:16px;line-height:1.5">
+  <div class="grid grid-cols-3 gap-3 text-center">
+    <div><p class="font-serif text-3xl text-sage">$315B</p><p class="text-xs">Tech industry revenue, FY26 estimate<br><span class="opacity-60">NASSCOM, 2026</span></p></div>
+    <div><p class="font-serif text-3xl text-sage">~6M</p><p class="text-xs">Workers employed<br><span class="opacity-60">NASSCOM, 2026</span></p></div>
+    <div><p class="font-serif text-3xl text-terra">+28%</p><p class="text-xs">Advertised wage premium, AI-focused roles<br><span class="opacity-60">World Bank via PIB, 2026</span></p></div>
+  </div>
+</figure>`;
+
 /* Drawer */
 function setNotes(open) {
   $("notes-wrap").classList.toggle("open", open);
@@ -429,7 +567,7 @@ function copyText(text, msg) {
 }
 $("copy-email").onclick = () => copyText("naishamalik01@gmail.com", "Email copied!");
 
-let activeCategory = "All", pipeFilter = "All", lastFocused = null;
+let activeCategory = "All", lastFocused = null;
 const readerEl = $("reader");
 function esc(t) { const d = document.createElement("div"); d.textContent = t == null ? "" : String(t); return d.innerHTML; }
 
@@ -444,6 +582,7 @@ function art(category) {
   const g = {
     "Macroeconomics": '<circle cx="320" cy="45" r="22" fill="currentColor" opacity=".35"/><path d="M0 112q25-12 50 0t50 0 50 0 50 0 50 0 50 0 50 0 50 0M0 130q25-12 50 0t50 0 50 0 50 0 50 0 50 0 50 0 50 0" fill="none" stroke="currentColor" stroke-width="2"/><path d="M110 98h150l-14 14H122zM200 84h40v14h-40z" fill="currentColor"/>',
     "Financial Economics": '<g stroke="currentColor" stroke-width="2" fill="currentColor"><path d="M60 40v90M110 60v70M160 30v80M210 55v85M260 35v75M310 20v70" fill="none"/><rect x="52" y="60" width="16" height="40"/><rect x="102" y="80" width="16" height="30" opacity=".4"/><rect x="152" y="50" width="16" height="40"/><rect x="202" y="75" width="16" height="45" opacity=".4"/><rect x="252" y="50" width="16" height="35"/><rect x="302" y="35" width="16" height="40"/></g>',
+    "Public Policy": '<g fill="currentColor"><rect x="60" y="70" width="40" height="60" opacity=".5"/><rect x="120" y="50" width="40" height="80" opacity=".7"/><rect x="180" y="30" width="40" height="100"/><path d="M40 130h300" stroke="currentColor" stroke-width="3"/><path d="M260 110l30-30 20 15 40-45" fill="none" stroke="currentColor" stroke-width="3"/></g>',
     "Behavioural Economics": '<g fill="none" stroke="currentColor" stroke-width="2"><circle cx="300" cy="75" r="55"/><circle cx="300" cy="75" r="35"/><circle cx="300" cy="75" r="14" fill="currentColor"/><path d="M60 110L140 50L220 100L260 70"/></g><g fill="currentColor"><circle cx="60" cy="110" r="6"/><circle cx="140" cy="50" r="6"/><circle cx="220" cy="100" r="6"/></g>'
   };
   return '<svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;color:var(--c);opacity:.5">' + (g[category] || "") + '</svg>';
@@ -487,23 +626,6 @@ function renderArticles() {
   });
 }
 
-/* Research pipeline */
-function renderPipeline() {
-  $("pipe-filters").innerHTML = "";
-  ["All", "Drafting", "Researching"].forEach(s => {
-    const b = document.createElement("button"), on = s === pipeFilter;
-    b.type = "button"; b.textContent = s; b.setAttribute("aria-pressed", on);
-    b.className = "text-xs font-semibold px-3.5 py-1.5 rounded-full border transition-colors " + (on ? "bg-sage text-linen border-sage" : "bg-ivory border-rule hover:border-terra hover:text-terra");
-    b.onclick = () => { pipeFilter = s; renderPipeline(); };
-    $("pipe-filters").appendChild(b);
-  });
-  const shown = pipeline.filter(p => pipeFilter === "All" || p.status === pipeFilter);
-  $("pipe-list").innerHTML = shown.length ? shown.map(p =>
-    '<li class="bg-ivory border border-rule border-l-[4px] border-l-terra p-5 shadow-soft"><p class="font-serif text-xl font-medium text-forest">' + esc(p.title) + '</p>' +
-    '<ol class="mt-4 flex gap-2 text-xs">' + steps.map(s => '<li class="px-2.5 py-1 rounded-full border ' + (s === p.status ? "bg-terra text-ivory border-terra font-semibold" : "border-rule opacity-60") + '">' + s + '</li>').join("") + '</ol></li>').join("")
-    : '<li class="text-sm italic">No papers with this status right now.</li>';
-}
-
 /* Reader */
 function openReader(a) {
   lastFocused = document.activeElement;
@@ -520,6 +642,10 @@ function openReader(a) {
   if (slot2) slot2.outerHTML = shockHTML;
   const slot3 = $("reader-content").querySelector('[data-chart="oil"]');
   if (slot3) { slot3.outerHTML = oilHTML; wireOil(); }
+  const slot4 = $("reader-content").querySelector('[data-chart="sim"]');
+  if (slot4) { slot4.outerHTML = simHTML; wireSim(); }
+  const slot5 = $("reader-content").querySelector('[data-chart="stats"]');
+  if (slot5) slot5.outerHTML = statsHTML;
   $("notes-btn").classList.toggle("hidden", !a.notes);
   $("notes-body").innerHTML = a.notes || "";
   setNotes(false);
@@ -579,7 +705,7 @@ document.querySelectorAll(".mobile-link").forEach(l => l.onclick = () => setMenu
 window.addEventListener("keydown", e => { if (e.key === "Escape" && !menu.classList.contains("hidden")) { setMenu(false); menuBtn.focus(); } });
 
 $("year").textContent = new Date().getFullYear();
-renderFilters(); renderArticles(); renderPipeline();
+renderFilters(); renderArticles();
 </script>
 </body>
 </html>
